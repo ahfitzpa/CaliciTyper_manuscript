@@ -5,8 +5,12 @@ found, and which file every reported number came out of.
 
 This repository holds **benchmarking and figure-generation scripts only**. The
 tool itself is a dependency, installed separately from
-[CaliciTyper](https://github.com/ahfitzpa/CaliciTyper); the scored benchmark
-tables are deposited on Zenodo.
+[CaliciTyper](https://github.com/ahfitzpa/CaliciTyper)
+([doi:10.5281/zenodo.25007211](https://doi.org/10.5281/zenodo.25007211);
+concept [doi:10.5281/zenodo.25007210](https://doi.org/10.5281/zenodo.25007210));
+the scored benchmark tables are deposited on Zenodo
+([doi:10.5281/zenodo.25292515](https://doi.org/10.5281/zenodo.25292515);
+concept [doi:10.5281/zenodo.25292514](https://doi.org/10.5281/zenodo.25292514)).
 
 ```
 benchmarking/
@@ -15,8 +19,8 @@ benchmarking/
   gii4_epitopes/  GII.4 VP1 antigenic-site curation and validation
   insilico_pcr/   45-assay in silico PCR primer panel and evaluation
   README.md       this file
-../data/          benchmark inputs      (gitignored -> Zenodo)
-../outputs/       scored benchmark output (gitignored -> Zenodo)
+../data/          benchmark inputs      (gitignored; amplicon panel at doi:10.5281/zenodo.7271067)
+../outputs/       scored benchmark output (gitignored -> doi:10.5281/zenodo.25292515)
 ```
 
 Three roots, each overridable, so nothing has to be edited to run elsewhere:
@@ -27,12 +31,16 @@ Three roots, each overridable, so nothing has to be edited to run elsewhere:
 | `CALICITYPER_BENCH_DATA` | `../data` | downloaded panels and build products |
 | `CALICITYPER_BENCH_OUT` | `../outputs` | the scored tables |
 
-The outputs are deposited as `benchmarking-datasets-<version>.tar.gz`, built
-by `scripts/build_benchmark_archive.py` and kept **separate from the
-reference-data archive**: the reference set decides what a call is and is
-verified on install, whereas these record how well those calls did. The two
-version independently, and a benchmark rerun should not oblige a new
-reference set.
+The outputs are deposited as `benchmarking-datasets-0.8.1.tar.gz`
+([doi:10.5281/zenodo.25292515](https://doi.org/10.5281/zenodo.25292515);
+concept [doi:10.5281/zenodo.25292514](https://doi.org/10.5281/zenodo.25292514)),
+built by `scripts/build_benchmark_archive.py` and kept **separate to the
+reference-data archive** (`calicityper-reference-0.8.1.tar.gz`,
+[doi:10.5281/zenodo.24354774](https://doi.org/10.5281/zenodo.24354774);
+concept [doi:10.5281/zenodo.24161235](https://doi.org/10.5281/zenodo.24161235)):
+the reference set decides what a call is and is verified on install, whereas
+these record how well those calls did. The two version independently, and a
+benchmark rerun should not oblige a new reference set.
 
 `validation/results_rivm.csv`, the Norovirus Typing Tool's own export, is in
 neither archive: this project does not redistribute it (see the tool's
