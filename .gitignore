@@ -1,0 +1,28 @@
+# Benchmark inputs and scored outputs (deposited separately on Zenodo)
+data/
+outputs/
+zenodo/
+
+# Generated figures, plotting environment, and built manuscript documents
+manuscript/figures/
+manuscript/figenv/
+manuscript/*.docx
+manuscript/*.pdf
+
+# Generated benchmark sub-directory outputs
+benchmarking/gii4_epitopes/results/
+benchmarking/insilico_pcr/results/
+
+# Job logs, downloaded helper binaries, and container images
+logs/
+tools/
+*.sif
+
+# Python / test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
